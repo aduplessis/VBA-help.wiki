@@ -4,4 +4,4 @@
 
 ***
 
-* [[Sorting an Array]|[Array-Sorting]
+* [[Sorting an Array|Array-Sorting]]
